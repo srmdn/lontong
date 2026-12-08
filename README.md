@@ -46,7 +46,7 @@ bun install
 bun run dev
 
 # Run tests
-bun test
+bun run test
 
 # Build for production
 bun run build

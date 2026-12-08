@@ -4,7 +4,7 @@ export const TAGLINE = 'Alternatif cPanel untuk operator VPS modern.';
 
 export const SUBHEADLINE = 'Workflow inti untuk domain, SSL, deploy, dan backup tanpa beban panel lama. Dibangun dengan Go dan Caddy untuk operasi yang ringan.';
 
-export const INSTALL_COMMAND = 'curl -sSL https://raw.githubusercontent.com/username/lontong/main/install.sh | bash';
+export const INSTALL_COMMAND = 'git clone https://github.com/srmdn/lontong.git && cd lontong && bun install && bun run dev';
 
 export const PROOF_METRICS: ProofMetric[] = [
   { label: 'Idle RAM', value: '< 100MB', note: 'Target pada VPS 1GB' },
@@ -54,7 +54,7 @@ export const WORKFLOW_ITEMS: WorkflowItem[] = [
 
 export const COMPARISON_DATA: ComparisonRow[] = [
   {
-    feature: 'Idle RAM (benchmark internal)',
+    feature: 'Idle RAM (target desain)',
     cpanel: '> 1GB',
     other: '~500MB - 1GB',
     lontong: '< 100MB',
@@ -81,7 +81,7 @@ export const COMPARISON_DATA: ComparisonRow[] = [
 
 export const MIGRATION_SCOPE: ScopeBucket[] = [
   {
-    title: 'Works now',
+    title: 'Rilis pertama',
     items: [
       'Domain binding dan SSL otomatis',
       'Deploy static + app service workflow',
@@ -90,7 +90,7 @@ export const MIGRATION_SCOPE: ScopeBucket[] = [
     ],
   },
   {
-    title: 'In progress',
+    title: 'Sedang dikerjakan',
     items: [
       'Importer struktur akun dari panel lama',
       'Email stack orchestration',
@@ -98,7 +98,7 @@ export const MIGRATION_SCOPE: ScopeBucket[] = [
     ],
   },
   {
-    title: 'Planned',
+    title: 'Direncanakan',
     items: [
       'Cluster node management',
       'High availability profile',

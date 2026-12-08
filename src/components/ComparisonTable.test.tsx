@@ -5,7 +5,7 @@ import { ComparisonTable } from './ComparisonTable'
 describe('ComparisonTable', () => {
   it('renders benchmark rows', () => {
     render(<ComparisonTable />)
-    expect(screen.getByText('Idle RAM (benchmark internal)')).toBeTruthy()
+    expect(screen.getByText('Idle RAM (target desain)')).toBeTruthy()
     expect(screen.getByText('Provision Domain + SSL')).toBeTruthy()
     expect(screen.getByText('Deploy aplikasi kecil')).toBeTruthy()
     expect(screen.getByText('Perubahan config runtime')).toBeTruthy()
@@ -26,7 +26,7 @@ describe('ComparisonTable', () => {
 
   it('renders section heading', () => {
     render(<ComparisonTable />)
-    expect(screen.getByText(/Bukti performa dan batas kompatibilitas/)).toBeTruthy()
-    expect(screen.getByText('Works now')).toBeTruthy()
+    expect(screen.getByText(/Target performa dan batas kompatibilitas/)).toBeTruthy()
+    expect(screen.getByText('Rilis pertama')).toBeTruthy()
   })
 })

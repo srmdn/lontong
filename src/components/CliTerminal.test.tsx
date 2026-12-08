@@ -10,7 +10,7 @@ describe('CliTerminal', () => {
 
   it('renders the install command', () => {
     render(<CliTerminal />)
-    expect(screen.getByText(/curl -sSL/)).toBeTruthy()
+    expect(screen.getByText(/git clone https:\/\/github.com\/srmdn\/lontong/)).toBeTruthy()
   })
 
   it('has a copy button', () => {
@@ -24,7 +24,7 @@ describe('CliTerminal', () => {
 
     render(<CliTerminal />)
     await userEvent.click(screen.getByRole('button'))
-    expect(writeText).toHaveBeenCalledWith(expect.stringContaining('curl'))
+    expect(writeText).toHaveBeenCalledWith(expect.stringContaining('git clone'))
   })
 
   it('shows Copied feedback after click', async () => {
@@ -37,7 +37,7 @@ describe('CliTerminal', () => {
 
   it('renders preflight checklist content', () => {
     render(<CliTerminal />)
-    expect(screen.getByText(/Preflight checklist/)).toBeTruthy()
+    expect(screen.getByText(/Checklist migrasi/)).toBeTruthy()
     expect(screen.getByText(/Gunakan staging VPS terlebih dahulu/)).toBeTruthy()
   })
 })

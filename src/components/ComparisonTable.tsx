@@ -23,13 +23,13 @@ export function ComparisonTable() {
       <div className="max-w-6xl mx-auto px-6 sm:px-8 lg:px-12">
         <div className="text-center mb-16">
           <p className="text-xs tracking-[0.18em] uppercase text-muted-light dark:text-text-dark/40 font-medium mb-4">
-            Benchmark and Migration
+            Target and Migration
           </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-[-0.03em] text-text-light dark:text-text-dark">
-            Bukti performa dan batas kompatibilitas
+            Target performa dan batas kompatibilitas
           </h2>
           <p className="mt-4 max-w-3xl mx-auto text-sm sm:text-base text-muted-light dark:text-text-dark/60">
-            Angka ini untuk validasi awal. Tetap uji dengan beban riil workload Anda sebelum production.
+            Angka ini target desain, bukan hasil ukur rilis. Tetap uji dengan beban riil workload Anda sebelum production.
           </p>
         </div>
 

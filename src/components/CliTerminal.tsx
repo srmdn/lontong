@@ -33,10 +33,10 @@ export function CliTerminal() {
       <div className="max-w-5xl mx-auto">
         <div className="text-center mb-12">
           <h2 className="text-2xl sm:text-3xl font-bold tracking-[-0.03em] text-text-dark">
-            Verifikasi cepat di staging VPS
+            Jalankan landing page di lokal
           </h2>
           <p className="mt-4 text-sm sm:text-base text-text-dark/60 max-w-3xl mx-auto">
-            Jalankan instalasi di environment test, validasi workflow, lalu putuskan kesiapan untuk migrasi production.
+            Clone repo, install dependency, lalu jalankan dev server. Panel Go belum tersedia di repo ini, jadi belum ada perintah instalasi panel yang bisa dijalankan.
           </p>
         </div>
 
@@ -63,7 +63,7 @@ export function CliTerminal() {
           </div>
 
           <aside className="rounded-lg border border-white/[0.08] bg-white/[0.04] backdrop-blur-sm p-5">
-            <h3 className="text-sm uppercase tracking-[0.08em] font-semibold text-deep-red">Preflight checklist</h3>
+            <h3 className="text-sm uppercase tracking-[0.08em] font-semibold text-deep-red">Checklist migrasi</h3>
             <ul className="mt-4 space-y-2 text-sm text-text-dark/70">
               {PRECHECKS.map((item) => (
                 <li key={item}>{item}</li>
